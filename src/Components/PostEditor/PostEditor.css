@@ -1,0 +1,439 @@
+/* /* .post-editor-inline {
+  max-width: 900px;
+  margin: 18px auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.title-row {
+  max-width: 900px;
+  margin: 8px auto;
+  padding: 0 6px;
+}
+.post-title-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 16px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+/* toolbar */
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.toolbtn {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.15s;
+}
+.toolbtn:hover {
+  background: #f1f5f9;
+}
+.toolbtn.file-label input { display: none; }
+
+/* editor container */
+.inline-editor {
+  background: #fff;
+  border: 1px solid #e6e9ee;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 160px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  outline: none;
+}
+
+/* each line */
+.inline-editor .editor-line {
+  padding: 6px 8px;
+  min-height: 22px;
+  line-height: 1.4;
+  font-size: 15px;
+  color: #111827;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 2px 0;
+}
+
+/* focused line */
+.inline-editor .editor-line.focused {
+  box-shadow: inset 0 0 0 1px rgba(99,102,241,0.06);
+  border-radius: 4px;
+}
+
+/* code-line style */
+.inline-editor .editor-line.code-line {
+  background: #f3f4f6;
+  border-left: 3px solid #e5e7eb;
+  font-family: "Consolas", "Menlo", "Monaco", monospace;
+  color: #0f172a;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin: 6px 0;
+  white-space: pre-wrap;
+}
+
+/* image line */
+.inline-editor .editor-line.image-line {
+  padding: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.inline-editor .image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+.inline-editor .inline-image {
+  max-width: 80%;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+.inline-editor .inline-remove-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* attachments chips */
+.attachments-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.attachment-chip {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  padding: 6px 10px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.attachment-chip .chip-remove {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+/* footer */
+.editor-footer {
+  margin-top: 12px;
+  text-align: right;
+}
+.post-btn {
+  background: linear-gradient(135deg,#0ea5e9,#0284c7);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.post-btn:hover { transform: translateY(-1px); } */
+
+
+ */
+
+
+
+
+ 
+.post-editor-inline {
+  max-width: 900px;
+  margin: 18px auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.title-row {
+  max-width: 900px;
+  margin: 8px auto;
+  padding: 0 6px;
+}
+.post-title-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 16px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+/* toolbar */
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.toolbtn {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.15s;
+}
+.toolbtn:hover {
+  background: #f1f5f9;
+}
+.toolbtn.file-label input { display: none; }
+
+/* editor container */
+.inline-editor {
+  background: #fff;
+  border: 1px solid #e6e9ee;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 160px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  outline: none;
+}
+
+/* each line */
+.inline-editor .editor-line {
+  padding: 6px 8px;
+  min-height: 22px;
+  line-height: 1.4;
+  font-size: 15px;
+  color: #111827;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 2px 0;
+}
+
+/* focused line */
+.inline-editor .editor-line.focused {
+  box-shadow: inset 0 0 0 1px rgba(99,102,241,0.06);
+  border-radius: 4px;
+}
+
+/* code-line style */
+.inline-editor .editor-line.code-line {
+  background: #f3f4f6;
+  border-left: 3px solid #e5e7eb;
+  font-family: "Consolas", "Menlo", "Monaco", monospace;
+  color: #0f172a;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin: 6px 0;
+  white-space: pre-wrap;
+}
+
+/* image line */
+.inline-editor .editor-line.image-line {
+  padding: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.inline-editor .image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+.inline-editor .inline-image {
+  max-width: 80%;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+.inline-editor .inline-remove-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* attachments chips */
+.attachments-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.attachment-chip {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  padding: 6px 10px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.attachment-chip .chip-remove {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+/* footer */
+.editor-footer {
+  margin-top: 12px;
+  text-align: right;
+}
+.post-btn {
+  background: linear-gradient(135deg,#0ea5e9,#0284c7);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.post-btn:hover { transform: translateY(-1px); }
+/* --- Tags section --- */
+.tags-picker { 
+  display: grid; 
+  gap: .5rem; 
+  margin-top: 4px;
+}
+
+.tags-picker .picker-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.tags-picker .tag-pill {
+  padding: .35rem .6rem;
+  border-radius: 999px;
+  border: 1px solid #d1d5db; /* light gray */
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.tags-picker .tag-pill.on {
+  border-color: #111827;              /* darker border when selected */
+  box-shadow: 0 0 0 2px rgba(0,0,0,.05) inset;
+  font-weight: 600;
+}
+
+.tags-picker .tag-pill:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+/* helper text classes used by TagsPicker (since we aren't using Tailwind here) */
+.text-sm { font-size: 0.875rem; }
+.opacity-70 { opacity: .7; }
+.text-red-600 { color: #dc2626; }
+
+/* Optional: spacing for the "Tags" label */
+section > label.block {
+  display: block;
+  margin: 8px 0 6px;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+/* ---------- Tags Picker (selectable chips) ---------- */
+.tags-picker {
+  display: grid;
+  gap: .5rem;
+  margin-top: 4px;
+}
+
+.tags-picker .picker-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.tags-picker .tag-pill {
+  padding: .35rem .6rem;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+  transition: transform .08s ease, box-shadow .12s ease, border-color .12s ease;
+}
+
+.tags-picker .tag-pill:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  border-color: #c3c7cf;
+}
+
+.tags-picker .tag-pill.on {
+  border-color: #111827;
+  box-shadow: 0 0 0 2px rgba(0,0,0,.05) inset;
+  font-weight: 600;
+}
+
+.tags-picker .tag-pill:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59,130,246,.25);
+}
+
+.tags-picker .tag-pill:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+/* helper text (used by picker when loading/error/empty) */
+.text-sm { font-size: 0.875rem; }
+.opacity-70 { opacity: .7; }
+.text-red-600 { color: #dc2626; }
+
+/* Optional: section label spacing */
+.tags-section > label,
+section > label.block {
+  display: block;
+  margin: 8px 0 6px;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+/* ---------- Read-only tag chips (for feed cards) ---------- */
+.tag-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag-chip {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+}
+
+/* Optional: compact variant */
+.tag-chip.sm { font-size: 11px; padding: 2px 6px; }
+
+
